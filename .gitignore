@@ -1,0 +1,39 @@
+# Build artifacts
+/build/
+/generated/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Binary / firmware
+*.elf
+*.bin
+*.o
+*.obj
+*.a
+*.map
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+tensorflow/
+
+# WSL / temp
+*.tmp
